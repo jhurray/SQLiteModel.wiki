@@ -1,5 +1,5 @@
 ##Functionality
-* [Setting up a model]()
+* [Setting up a model](https://github.com/jhurray/SQLiteModel/wiki/Setting-up-a-model)
 * [Creating a table]()
 * [Creating a model]()
 * [Getters]()
