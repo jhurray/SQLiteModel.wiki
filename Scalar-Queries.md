@@ -1,4 +1,4 @@
-Right no the only scalar query supported is `count`. This is a quicker operation than fetching all instances of a model and getting the count of the array.
+Currently the only scalar query supported is `count`. This is a quicker operation than fetching all instances of a model and getting the count of the array.
 
 ```swift
 let count = try Movie.count()
