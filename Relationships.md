@@ -1,4 +1,35 @@
-SQLiteModel supports single relationships, optional single relationships, and multiple relationships (many to one, many to many). Relationships can also be marked as unique. 
+####Relationship<T>
+`Relationship` is a generic struct used to declare relationships between models that conform to SQLiteModel. Its initialization is similar to `Expression<T>` in that it takes a string value which is used to build the schema. 
+
+```swift
+static let myRelationship = Relationship<OtherModel>("other_model")
+```
+
+**SQLiteModel supports:**    
+* Single relationships `Relationship<T>`    
+* Optional single relationships `Relationship<T?>`    
+* Multiple relationships `Relationship<[T]>`       
+
+Relationships can also be marked as **unique**. 
+```swift
+static let myUniqueRelationship = Relationship<OtherModel>("other_model", unique: true)
+```
+
+Relationships must be added in the `buildTable` method of the model:
+
+```swift
+static let myRelationship = Relationship<OtherModel>("other_model")
+
+static func buildTable(tableBuilder: TableBuilder) {
+    ...
+    tableBuilder.relationship(myRelationship, mappedFrom: self)
+    ...
+}
+```
+
+The `mappedFrom` parameter exists to declare the second half of the mapping. Most of the time you will want to map from the models type, but there are times when you may want to hold a reference to a relationship between 2 other models. 
+
+###Putting it all together
 
 To show examples of this, lets build off our Movie model.
 
