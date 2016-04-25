@@ -23,5 +23,5 @@
 * [SQLiteAtomic](https://github.com/jhurray/SQLiteModel/wiki/SQLiteAtomic)
 
 ##SQLite.swift Reference
-* [Custom value types]()
-* [Setters]()
+* [Custom value types](https://github.com/stephencelis/SQLite.swift/blob/master/Documentation/Index.md#custom-types)
+* [Setters](https://github.com/stephencelis/SQLite.swift/blob/master/Documentation/Index.md#setters)
