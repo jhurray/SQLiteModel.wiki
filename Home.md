@@ -4,11 +4,13 @@
 * [Creating a Model](https://github.com/jhurray/SQLiteModel/wiki/Creating-a-model)
 * [Getters](https://github.com/jhurray/SQLiteModel/wiki/Getters)
 * [Setters](https://github.com/jhurray/SQLiteModel/wiki/Setters)
+* [Saving a Model]()
+* [Fetching Models]()
 * [Relationships](https://github.com/jhurray/SQLiteModel/wiki/Relationships)
-* [Sync vs Async](https://github.com/jhurray/SQLiteModel/wiki/Sync-vs-Async)
-* [Thread Safety](https://github.com/jhurray/SQLiteModel/wiki/Thread-safety)
 * [Scalar Queries](https://github.com/jhurray/SQLiteModel/wiki/Scalar-queries)
 * [Schema Alterations](https://github.com/jhurray/SQLiteModel/wiki/Schema-alterations)
+* [Sync vs Async](https://github.com/jhurray/SQLiteModel/wiki/Sync-vs-Async)
+* [Thread Safety](https://github.com/jhurray/SQLiteModel/wiki/Thread-safety)
 * [Logging](https://github.com/jhurray/SQLiteModel/wiki/Logging)
 
 ##SQLiteModel Protocol
