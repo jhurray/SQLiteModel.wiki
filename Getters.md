@@ -4,7 +4,7 @@ All models conforming to `SQLiteModel` have a static method called `get` which w
 let title = myMovie.get(Movie.Title)
 ```
 
-You can also use the `=>` for some syntactic sugar
+You can also use the `=>` operator for some syntactic sugar
 
 ```swift
 let title = myMovie => Movie.Title
