@@ -1,17 +1,20 @@
 **SQLiteModel** is a protocol, so to add functionality to a model, your `struct` or `class` must conform to `SQLiteModel`. 
+>Caveat: classes conforming to `SQLiteModel` must be `final`
 
 There are only 2 methods / properties that need to be overridden:
 
 ```swift
 // Swift protocols do not support variable storage :(
 var localID: SQLiteModelID
-```    
+``` 
 ```swift
 // A method used to add columns / relationships to the database table
 static func buildTable(tableBuilder: TableBuilder) -> Void
 ```
 
 >`TableBuilder` is a class from `SQLite.swift`. A full list of `TableBuilder` methods can be found [here](https://github.com/stephencelis/SQLite.swift/blob/master/SQLite/Typed/Schema.swift#L216)
+
+`localID` is populated under the hood and is used as a hash for an in-memory cache. Generally you should never set localID. It is a good idea to initialize `localID` to -1 to indicate that the model is unassociated with a row, although its not necessary. 
 
 ####Putting it all together
 
