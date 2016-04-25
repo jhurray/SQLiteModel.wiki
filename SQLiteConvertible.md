@@ -61,6 +61,7 @@ func setInBackground<V: SQLiteModel>(column: Relationship<V?>, value: V?, comple
 func setInBackground<V: SQLiteModel>(column: Relationship<[V]>, value: [V], completion: (Void -> Void)?)
 ```
 
+***
 
 ```swift
 public protocol SQLiteConvertible: SQLiteModelAbstract {
