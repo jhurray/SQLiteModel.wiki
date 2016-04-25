@@ -25,3 +25,5 @@
 ##SQLite.swift Reference
 * [Custom value types](https://github.com/stephencelis/SQLite.swift/blob/master/Documentation/Index.md#custom-types)
 * [Setters](https://github.com/stephencelis/SQLite.swift/blob/master/Documentation/Index.md#setters)
+* [Queries](https://github.com/stephencelis/SQLite.swift/blob/master/Documentation/Index.md#building-complex-queries)
+* [Expressions](https://github.com/stephencelis/SQLite.swift/blob/master/Documentation/Index.md#expressions)
