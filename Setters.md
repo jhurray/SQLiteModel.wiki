@@ -4,7 +4,7 @@ All models conforming to `SQLiteModel` have a static method called `set` which w
 myMovie.set(Movie.Title, "new title")
 ```
 
-You can also use the `<|` and '|>' operators for some syntactic sugar.
+You can also use the `<|` and `|>` operators for some syntactic sugar.
 
 ```swift
 myMovie <| Movie.Title |> "new title"
