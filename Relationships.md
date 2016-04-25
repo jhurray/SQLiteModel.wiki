@@ -29,6 +29,20 @@ static func buildTable(tableBuilder: TableBuilder) {
 
 The `mappedFrom` parameter exists to declare the second half of the mapping. Most of the time you will want to map from the models type, but there are times when you may want to hold a reference to a relationship between 2 other models. 
 
+####Counts
+
+You can get the count of any multiple relationship with the instance method `countForRelationship`.
+
+```swift
+struct Person {
+    ...
+    static let siblings = Relationship<[Person]>("siblings")
+    ...
+}
+
+let somePerson = Person.fetchAll().first
+let siblingCount = somePerson?.countForRelationship(Person.siblings)
+```
 ###Putting it all together
 
 To show examples of this, lets build off our Movie model.
