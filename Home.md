@@ -6,7 +6,7 @@
 * [Setters](https://github.com/jhurray/SQLiteModel/wiki/Setters)
 * [Saving a Model](https://github.com/jhurray/SQLiteModel/wiki/Saving-a-Model)
 * [Deleting a Model](https://github.com/jhurray/SQLiteModel/wiki/Deleting-a-Model)
-* [Fetching Models]()
+* [Fetching Models](https://github.com/jhurray/SQLiteModel/wiki/Fetching-Models)
 * [Relationships](https://github.com/jhurray/SQLiteModel/wiki/Relationships)
 * [Scalar Queries](https://github.com/jhurray/SQLiteModel/wiki/Scalar-queries)
 * [Schema Alterations](https://github.com/jhurray/SQLiteModel/wiki/Schema-alterations)
