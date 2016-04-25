@@ -4,7 +4,7 @@
 * [Creating a Model](https://github.com/jhurray/SQLiteModel/wiki/Creating-a-model)
 * [Getters](https://github.com/jhurray/SQLiteModel/wiki/Getters)
 * [Setters](https://github.com/jhurray/SQLiteModel/wiki/Setters)
-* [Saving a Model]()
+* [Saving a Model](https://github.com/jhurray/SQLiteModel/wiki/Saving-a-Model)
 * [Fetching Models]()
 * [Relationships](https://github.com/jhurray/SQLiteModel/wiki/Relationships)
 * [Scalar Queries](https://github.com/jhurray/SQLiteModel/wiki/Scalar-queries)
