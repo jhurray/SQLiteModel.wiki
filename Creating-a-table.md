@@ -30,3 +30,7 @@ func application(application: UIApplication, didFinishLaunchingWithOptions launc
     return true
 }
 ```
+
+###Dropping a Table
+
+You can drop a table with the static `dropTable` method, but this is not recommended :)
