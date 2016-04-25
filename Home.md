@@ -1,4 +1,5 @@
 ##Functionality
+An overview of how everything works
 * [Setting Up a Model](https://github.com/jhurray/SQLiteModel/wiki/Setting-up-a-model)
 * [Creating a Table](https://github.com/jhurray/SQLiteModel/wiki/Creating-a-table)
 * [Creating a Model](https://github.com/jhurray/SQLiteModel/wiki/Creating-a-model)
@@ -15,6 +16,7 @@
 * [Logging](https://github.com/jhurray/SQLiteModel/wiki/Logging)
 
 ##SQLiteModel Protocol
+Discussion of every method exposed by the `SQLiteModel` protocol
 * [SQLiteConvertible](https://github.com/jhurray/SQLiteModel/wiki/SQLiteConvertible)
 * [SQLiteTableOperations](https://github.com/jhurray/SQLiteModel/wiki/SQLiteTableOperations)
 * [SQLiteCreatable](https://github.com/jhurray/SQLiteModel/wiki/SQLiteCreatable)
@@ -26,6 +28,7 @@
 * [SQLiteAtomic](https://github.com/jhurray/SQLiteModel/wiki/SQLiteAtomic)
 
 ##SQLite.swift Reference
+Most used types and patterns from `SQLite.swift`
 * [Source](https://github.com/stephencelis/SQLite.swift/tree/master/SQLite)
 * [Documentation](https://github.com/stephencelis/SQLite.swift/blob/master/Documentation/Index.md)
 * [Custom value types](https://github.com/stephencelis/SQLite.swift/blob/master/Documentation/Index.md#custom-types)
