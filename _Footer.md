@@ -1,3 +1,1 @@
-```swift
-try Wiki.dropTable()
-```
+
