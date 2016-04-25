@@ -12,15 +12,15 @@
 * [Logging](https://github.com/jhurray/SQLiteModel/wiki/Logging)
 
 ##SQLiteModel Protocol
-* [SQLiteConvertible]()
-* [SQLiteTableOperations]()
-* [SQLiteCreatable]()
-* [SQLiteDeletable]()
-* [SQLiteFetchable]()
-* [SQLiteInstance]()
-* [SQLiteQueryable]()
-* [SQLiteScalarQueryable]()
-* [SQLiteAtomic]()
+* [SQLiteConvertible](https://github.com/jhurray/SQLiteModel/wiki/SQLiteConvertible)
+* [SQLiteTableOperations](https://github.com/jhurray/SQLiteModel/wiki/SQLiteTableOperations)
+* [SQLiteCreatable](https://github.com/jhurray/SQLiteModel/wiki/SQLiteCreatable)
+* [SQLiteDeletable](https://github.com/jhurray/SQLiteModel/wiki/SQLiteDeletable)
+* [SQLiteFetchable](https://github.com/jhurray/SQLiteModel/wiki/SQLiteFetchable)
+* [SQLiteInstance](https://github.com/jhurray/SQLiteModel/wiki/SQLiteInstance)
+* [SQLiteQueryable](https://github.com/jhurray/SQLiteModel/wiki/SQLiteQueryable)
+* [SQLiteScalarQueryable](https://github.com/jhurray/SQLiteModel/wiki/SQLiteScalarQueryable)
+* [SQLiteAtomic](https://github.com/jhurray/SQLiteModel/wiki/SQLiteAtomic)
 
 ##SQLite.swift Reference
 * [Custom value types]()
