@@ -1,3 +1,5 @@
+##Overview
+`SQLiteGettable` facilitates the transfer of data from the database and cache layer to the model.
 
 ##Getters
 
