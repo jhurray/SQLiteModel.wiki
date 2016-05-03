@@ -1,6 +1,6 @@
 ##Overview
 
-`SQLiteConvertible` facilitates the transfer of data from the model layer to the data / cache layer and vice versa. 
+`SQLiteConvertible` allows customization for the setup of a database in relation to a model.
 
 ##Table
 Name of the table in the database. 
