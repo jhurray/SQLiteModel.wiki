@@ -18,6 +18,8 @@ An overview of how everything works
 ##SQLiteModel Protocol
 Discussion of every method exposed by the `SQLiteModel` protocol
 * [SQLiteConvertible](https://github.com/jhurray/SQLiteModel/wiki/SQLiteConvertible)
+* [SQLiteGettable](https://github.com/jhurray/SQLiteModel/wiki/SQLiteGettable)
+* [SQLiteSettable](https://github.com/jhurray/SQLiteModel/wiki/SQLiteSettable)
 * [SQLiteTableOperations](https://github.com/jhurray/SQLiteModel/wiki/SQLiteTableOperations)
 * [SQLiteCreatable](https://github.com/jhurray/SQLiteModel/wiki/SQLiteCreatable)
 * [SQLiteDeletable](https://github.com/jhurray/SQLiteModel/wiki/SQLiteDeletable)
