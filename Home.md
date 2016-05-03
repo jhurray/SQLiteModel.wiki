@@ -1,6 +1,7 @@
 ##Functionality
 An overview of how everything works
 * [Setting Up a Model](https://github.com/jhurray/SQLiteModel/wiki/Setting-up-a-model)
+* [Database Connections](https://github.com/jhurray/SQLiteModel/wiki/Database-Connections)
 * [Creating a Table](https://github.com/jhurray/SQLiteModel/wiki/Creating-a-table)
 * [Creating a Model](https://github.com/jhurray/SQLiteModel/wiki/Creating-a-model)
 * [Getters](https://github.com/jhurray/SQLiteModel/wiki/Getters)
