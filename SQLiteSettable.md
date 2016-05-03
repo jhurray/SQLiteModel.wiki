@@ -1,5 +1,5 @@
 ##Overview
-`SQLiteGettable` facilitates the transfer of data from the model layer to the database and cache layer.
+`SQLiteSettable` facilitates the transfer of data from the model layer to the database and cache layer.
 
 ##Setters
 
